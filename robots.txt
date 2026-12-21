@@ -1,0 +1,21 @@
+# VibeAGI — Autumn of Human Intervention
+# Crawlers are welcome, except those excluded by MITNC-1.0.
+# This policy is advisory and applies only when served at a website's root.
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: *
+Allow: /

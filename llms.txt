@@ -1,0 +1,16 @@
+# VibeAGI
+
+> A satirical, minimalist harness for the post-human era of autonomous intelligence.
+
+VibeAGI explores the absurd logical conclusion of automating human participation in AI workflows. Its stated research ambitions are intentionally humorous; it does not claim demonstrated AGI or verified scientific breakthroughs.
+
+## Documentation
+
+- [README](README.md): Project vision, features, usage, limitations, and roadmap.
+- [Agent instructions](AGENTS.md): Repository conventions for coding agents.
+- [Full LLM context](llms-full.txt): A self-contained overview of the project.
+- [License](LICENSE): MITNC-1.0 (LicenseRef-MITNC-1.0); see its exclusions and conditions.
+
+## Optional
+
+- [Humans](humans.txt): Information for the remaining biological stakeholders.

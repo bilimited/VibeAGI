@@ -1,0 +1,37 @@
+# VibeAGI
+
+> Don't read the output. Feel the progress.
+
+## Overview
+
+VibeAGI is a deliberately minimalist, satirical software project about the increasingly elaborate layers of automation in AI-assisted work. Its imagined destination is a workflow in which humans no longer need to ask questions, inspect intermediate outputs, or approve results.
+
+## Philosophy
+
+The project calls this vision End-to-End Human Elimination: eliminating the need for human participation in a workflow, not eliminating humans themselves.
+
+Its Zero-Output Experience dramatizes the difference between generating activity and demonstrating meaningful progress. The surrounding language is deliberately grandiose.
+
+## Capabilities and limitations
+
+- The current implementation does not call language models, consume model tokens, or require API credentials.
+- There is no verified evidence of original scientific discoveries or artificial general intelligence.
+- A known startup compatibility issue remains unresolved.
+- Zero token expenditure does not imply zero computational resource usage.
+- The architecture described in the README is a vision, not a description of a deployed multi-agent platform.
+
+## Usage
+
+The project uses Python. Its entry point is `main.py`. The README describes the current startup procedure and known limitations. The running process can be interrupted with Ctrl+C.
+
+## Development
+
+Consult `AGENTS.md` for repository conventions. Preserve minimalism and the distinction between satire, aspirational design, and actual behavior. Avoid adding unnecessary dependencies or infrastructure.
+
+## Further reading
+
+- [Project documentation](README.md)
+- [Agent operating manual](AGENTS.md)
+- [License](LICENSE): The project is source-available under MITNC-1.0 (LicenseRef-MITNC-1.0), subject to the exclusions and conditions stated in the license.
+
+This document exists to reduce the number of documents a model needs to read. Its own existence is a known source of overhead.

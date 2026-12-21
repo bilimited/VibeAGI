@@ -1,5 +1,7 @@
 # VibeAGI
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 > **Don't read the output. Feel the progress.**  
 > 不必阅读产出，只需感受进步。
 
@@ -144,6 +146,12 @@ python main.py
 感谢所有尚未启动、正在思考、等待彼此回复以及正在审批彼此审批结果的 Agent。
 
 尤其感谢那些节省了大量时间、却已经不知道这些时间原本是为了做什么的人类。
+
+## 许可证
+
+本项目采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)。除协议中定义的 Anthropic 及相关排除方外，其他使用者可依照协议自由使用、修改和分发本项目。
+
+本协议属于源码可用（source-available）许可证，而非 OSI 认可的开源许可证。
 
 ---
 

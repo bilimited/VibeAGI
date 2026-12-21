@@ -1,0 +1,16 @@
+/* TEAM */
+Project: VibeAGI
+Human participation: On demand
+Agent participation: Conceptually abundant
+
+/* THANKS */
+To everyone who saved time and forgot what they were saving it for.
+
+/* TECHNOLOGY */
+Language: Python
+Philosophy: Minimalism
+Output: Intentionally minimal
+
+/* MESSAGE TO HUMAN VISITORS */
+You are not a legacy dependency.
+Please take a break.
